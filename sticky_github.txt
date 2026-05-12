@@ -1,0 +1,4 @@
+Sticky Notes Application - GitHub Repository
+=============================================
+
+GitHub URL: https://github.com/MohauEdgar/sticky-notes-django

@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block title %}
+    Sticky Notes - {{ page_title }}
+{% endblock %}
+
+{% block content %}
+    <h2>{{ page_title }}</h2>
+
+    <div class="notes-grid">
+        {% for note in notes %}
+            <div class="note-card">
+                <h3>{{ note.title }}</h3>
+                <p>{{ note.content|truncatewords:20 }}</p>
+                <small>Created: {{ note.created_at }}</small>
+                <div class="actions">
+                    <a href="{% url 'note_detail' note.pk %}">View</a>
+                    <a href="{% url 'note_update' note.pk %}">Edit</a>
+                    <a href="{% url 'note_delete' note.pk %}">Delete</a>
+                </div>
+            </div>
+        {% empty %}
+            <p>No sticky notes available yet.</p>
+        {% endfor %}
+    </div>
+{% endblock %}

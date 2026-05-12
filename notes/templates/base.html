@@ -1,0 +1,32 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        {% block title %}
+            Sticky Notes
+        {% endblock %}
+    </title>
+    <link rel="stylesheet" href="{% static 'notes/styles.css' %}">
+</head>
+<body>
+    <header>
+        <h1>Sticky Notes Application</h1>
+        <nav>
+            <a href="{% url 'note_list' %}">Home</a>
+            <a href="{% url 'note_create' %}">Create Note</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Sticky Notes Application</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# Django
+*.log
+# NOTE: db.sqlite3 IS committed for this submission — it ships pre-migrated so
+# the reviewer can run the project without running `migrate` first. (For a
+# real-world project you would normally exclude it.)
+db.sqlite3-journal
+staticfiles/
+media/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Coverage / test artefacts
+.coverage
+htmlcov/
+.pytest_cache/
